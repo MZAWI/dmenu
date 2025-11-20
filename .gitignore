@@ -1,0 +1,6 @@
+*.o
+config.h
+dmenu_run
+dmenu_path
+stest
+dmenu
